@@ -1,8 +1,8 @@
 # OnPremise SRT Server — Documentation
 
 ![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)
-![Languages](https://img.shields.io/badge/languages-EN%20|%20ES-green)
-![Topics](https://img.shields.io/github/topics/streamRus/onpremise-srt-server-docs)
+![Languages](https://img.shields.io/badge/languages-EN%20%7C%20ES-green)
+![License](https://img.shields.io/badge/license-proprietary-orange)
 
 Official website: https://streamrus.com/
 
