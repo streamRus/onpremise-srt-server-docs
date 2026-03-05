@@ -1,5 +1,9 @@
 # OnPremise SRT Server — Documentación
 
+![docs](https://img.shields.io/badge/docs-GitHub_Pages-blue)
+![languages](https://img.shields.io/badge/languages-EN_%7C_ES-green)
+![license](https://img.shields.io/badge/license-propietario-orange)
+
 Web oficial: https://streamrus.com/
 
 Este repositorio contiene **solo documentación** de **OnPremise SRT Server**.
